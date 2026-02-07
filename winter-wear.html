@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter Wear for Kids - Festival Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <style>
+        .winter-hero {
+            background-image: linear-gradient(rgba(70, 130, 180, 0.3), rgba(135, 206, 250, 0.3)), 
+                              url('https://images.unsplash.com/photo-1483181957632-8bda974cbc91?w=1200');
+        }
+        
+        .page-heading {
+            text-align: center;
+            padding: 3rem 2rem 2rem;
+            color: #2d3748;
+        }
+        
+        .page-heading h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #4682b4;
+        }
+        
+        .page-heading p {
+            font-size: 1.2rem;
+            color: #4a5568;
+        }
+        
+        .age-sections {
+            padding: 2rem 3rem;
+        }
+        
+        .age-category {
+            margin-bottom: 3rem;
+        }
+        
+        .age-category h2 {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .product-item {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+        
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(70, 130, 180, 0.3);
+        }
+        
+        .product-image {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-item h3 {
+            color: #4682b4;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .age-range {
+            display: inline-block;
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-item p {
+            color: #4a5568;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 1.5rem;
+            color: #667eea;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+        
+        .add-to-cart {
+            background: linear-gradient(135deg, #4682b4 0%, #5f9ea0 100%);
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+        
+        .add-to-cart:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" style="text-decoration: none;">
+            <div class="logo">LOGO</div>
+        </a>
+        <div class="nav-links">
+            <div class="dropdown">
+                <a href="index.html#festival" class="dropdown-toggle">Festival Section</a>
+                <div class="dropdown-menu">
+                    <a href="holi.html">Holi</a>
+                    <a href="diwali.html">Diwali</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="index.html#cloths" class="dropdown-toggle">Cloths Section</a>
+                <div class="dropdown-menu">
+                    <a href="winter-wear.html">Winter Wear</a>
+                </div>
+            </div>
+            <a href="index.html#snacks">Snacks Section</a>
+            <span class="cart-icon">🛒</span>
+        </div>
+    </nav>
+
+    <div class="hero winter-hero">
+        <div class="hero-text">Kids Winter Wear Collection</div>
+    </div>
+
+    <div class="page-heading">
+        <h1>Winter Clothes for Kids (1-12 Years Old)</h1>
+        <p>Keep your little ones warm and stylish this winter season!</p>
+    </div>
+
+    <section class="age-sections">
+        <!-- 1-3 Years -->
+        <div class="age-category">
+            <h2>👶 Age 1-3 Years (Toddlers)</h2>
+            <div class="products-grid">
+                <div class="product-item">
+                    <div class="product-image">🧥</div>
+                    <span class="age-range">1-3 Years</span>
+                    <h3>Warm Hooded Jacket</h3>
+                    <p>Soft, warm jacket with hood. Perfect for tiny tots. Available in multiple colors.</p>
+                    <div class="price">₹799</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">🧣</div>
+                    <span class="age-range">1-3 Years</span>
+                    <h3>Baby Sweater Set</h3>
+                    <p>Complete set with sweater, cap, and mittens. Extra soft wool blend.</p>
+                    <div class="price">₹599</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">👖</div>
+                    <span class="age-range">1-3 Years</span>
+                    <h3>Thermal Inner Wear</h3>
+                    <p>Comfortable thermal set for extra warmth. Skin-friendly fabric.</p>
+                    <div class="price">₹399</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4-6 Years -->
+        <div class="age-category">
+            <h2>🧒 Age 4-6 Years (Preschool)</h2>
+            <div class="products-grid">
+                <div class="product-item">
+                    <div class="product-image">🧥</div>
+                    <span class="age-range">4-6 Years</span>
+                    <h3>Puffer Jacket</h3>
+                    <p>Stylish puffer jacket with zipper pockets. Water-resistant outer layer.</p>
+                    <div class="price">₹1,099</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">👕</div>
+                    <span class="age-range">4-6 Years</span>
+                    <h3>Woolen Pullover</h3>
+                    <p>Comfortable woolen pullover with fun designs. Machine washable.</p>
+                    <div class="price">₹699</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">👢</div>
+                    <span class="age-range">4-6 Years</span>
+                    <h3>Winter Boots</h3>
+                    <p>Warm and comfortable boots with non-slip sole. Perfect for outdoor play.</p>
+                    <div class="price">₹899</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7-9 Years -->
+        <div class="age-category">
+            <h2>👧 Age 7-9 Years (School Age)</h2>
+            <div class="products-grid">
+                <div class="product-item">
+                    <div class="product-image">🧥</div>
+                    <span class="age-range">7-9 Years</span>
+                    <h3>Winter Coat</h3>
+                    <p>Long winter coat with fleece lining. Stylish and super warm.</p>
+                    <div class="price">₹1,499</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">🧣</div>
+                    <span class="age-range">7-9 Years</span>
+                    <h3>Scarf & Gloves Set</h3>
+                    <p>Matching scarf and gloves set. Available in vibrant colors.</p>
+                    <div class="price">₹499</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">👖</div>
+                    <span class="age-range">7-9 Years</span>
+                    <h3>Fleece Track Pants</h3>
+                    <p>Comfortable fleece-lined track pants. Perfect for school and play.</p>
+                    <div class="price">₹599</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 10-12 Years -->
+        <div class="age-category">
+            <h2>🧑 Age 10-12 Years (Preteens)</h2>
+            <div class="products-grid">
+                <div class="product-item">
+                    <div class="product-image">🧥</div>
+                    <span class="age-range">10-12 Years</span>
+                    <h3>Premium Winter Jacket</h3>
+                    <p>Trendy winter jacket with multiple pockets. Windproof and waterproof.</p>
+                    <div class="price">₹1,799</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">👕</div>
+                    <span class="age-range">10-12 Years</span>
+                    <h3>Hooded Sweatshirt</h3>
+                    <p>Comfortable hooded sweatshirt with trendy prints. Cotton blend.</p>
+                    <div class="price">₹799</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-item">
+                    <div class="product-image">🧢</div>
+                    <span class="age-range">10-12 Years</span>
+                    <h3>Winter Cap & Muffler</h3>
+                    <p>Stylish cap and muffler combo. Keeps head and neck warm.</p>
+                    <div class="price">₹449</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <h3>Contact info</h3>
+            <p>Email: shop@festival.com<br>Phone: +1 234 567 890<br>Address: 123 Festival St.</p>
+        </div>
+        <div class="footer-section">
+            <h3>About the Shop</h3>
+            <p>Your premier destination for festival essentials,<br>quality clothing, delicious snacks, and event services.<br>Serving customers since 2024.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: <span id="cart-total-price">₹0</span></h3>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>

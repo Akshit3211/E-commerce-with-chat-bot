@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweets - Festival Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <style>
+        .sweets-hero {
+            background-image: linear-gradient(rgba(255, 192, 203, 0.3), rgba(255, 182, 193, 0.3)), 
+                              url('https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=1200');
+        }
+        
+        .products-grid {
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .product-item {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+        
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(255, 105, 180, 0.3);
+        }
+        
+        .product-item h3 {
+            color: #ff69b4;
+            margin-bottom: 1rem;
+        }
+        
+        .product-item p {
+            color: #4a5568;
+            line-height: 1.6;
+        }
+        
+        .price {
+            font-size: 1.5rem;
+            color: #667eea;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+        
+        .add-to-cart {
+            background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+        
+        .add-to-cart:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" style="text-decoration: none;">
+            <div class="logo">LOGO</div>
+        </a>
+        <div class="nav-links">
+            <div class="dropdown">
+                <a href="index.html#festival" class="dropdown-toggle">Festival Section</a>
+                <div class="dropdown-menu">
+                    <a href="holi.html">Holi</a>
+                    <a href="diwali.html">Diwali</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="index.html#cloths" class="dropdown-toggle">Cloths Section</a>
+                <div class="dropdown-menu">
+                    <a href="winter-wear.html">Winter Wear</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="index.html#snacks" class="dropdown-toggle">Snacks Section</a>
+                <div class="dropdown-menu">
+                    <a href="namkeen.html">Namkeen</a>
+                    <a href="sweets.html">Sweets</a>
+                </div>
+            </div>
+            <span class="cart-icon" id="cart-icon">🛒 <span class="cart-count" id="cart-count">0</span></span>
+        </div>
+    </nav>
+
+    <div class="hero sweets-hero">
+        <div class="hero-text">Traditional Sweets Collection</div>
+    </div>
+
+    <section class="products-grid">
+        <div class="product-item">
+            <h3>🍬 Kaju Katli</h3>
+            <p>Premium cashew fudge with silver leaf. The king of Indian sweets!</p>
+            <div class="price">₹599</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🟡 Motichoor Ladoo</h3>
+            <p>Delicious tiny boondi ladoos that melt in your mouth. Traditional favorite!</p>
+            <div class="price">₹349</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🟠 Besan Ladoo</h3>
+            <p>Classic gram flour ladoos with ghee and dry fruits. Homemade taste!</p>
+            <div class="price">₹299</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>⬜ Milk Barfi</h3>
+            <p>Rich and creamy milk barfi. Simple yet incredibly delicious!</p>
+            <div class="price">₹399</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🍯 Gulab Jamun</h3>
+            <p>Soft and spongy gulab jamuns soaked in sugar syrup. All-time favorite!</p>
+            <div class="price">₹279</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🟤 Jalebi</h3>
+            <p>Crispy and juicy jalebis. Best enjoyed warm with rabri or milk!</p>
+            <div class="price">₹249</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🌰 Soan Papdi</h3>
+            <p>Flaky, crispy sweet with cardamom flavor. Perfect gift option!</p>
+            <div class="price">₹329</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🥥 Coconut Barfi</h3>
+            <p>Fresh coconut barfi with perfect sweetness. Tropical delight!</p>
+            <div class="price">₹359</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🟫 Rasgulla</h3>
+            <p>Soft and spongy cottage cheese balls in sugar syrup. Bengali specialty!</p>
+            <div class="price">₹289</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🍬 Peda</h3>
+            <p>Traditional milk peda with saffron. Rich and aromatic!</p>
+            <div class="price">₹379</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🎁 Sweets Gift Box</h3>
+            <p>Assorted sweets box with 8 varieties. Perfect for gifting!</p>
+            <div class="price">₹899</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        
+        <div class="product-item">
+            <h3>🍫 Chocolate Barfi</h3>
+            <p>Modern twist on traditional barfi with rich chocolate flavor!</p>
+            <div class="price">₹429</div>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <h3>Contact info</h3>
+            <p>Email: shop@festival.com<br>Phone: +1 234 567 890<br>Address: 123 Festival St.</p>
+        </div>
+        <div class="footer-section">
+            <h3>About the Shop</h3>
+            <p>Your premier destination for festival essentials,<br>quality clothing, delicious snacks, and event services.<br>Serving customers since 2024.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: <span id="cart-total-price">₹0</span></h3>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" style="text-decoration: none;">
+            <div class="logo">LOGO</div>
+        </a>
+        <div class="nav-links">
+            <div class="dropdown">
+                <a href="#festival" class="dropdown-toggle">Festival Section</a>
+                <div class="dropdown-menu">
+                    <a href="holi.html">Holi</a>
+                    <a href="diwali.html">Diwali</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#cloths" class="dropdown-toggle">Cloths Section</a>
+                <div class="dropdown-menu">
+                    <a href="winter-wear.html">Winter Wear</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#snacks" class="dropdown-toggle">Snacks Section</a>
+                <div class="dropdown-menu">
+                    <a href="namkeen.html">Namkeen</a>
+                    <a href="sweets.html">Sweets</a>
+                </div>
+            </div>
+            <span class="cart-icon" id="cart-icon">🛒 <span class="cart-count" id="cart-count">0</span></span>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-text">Welcome to Our Store</div>
+    </div>
+
+    <section class="services-section">
+        <div class="service-card" id="marriage-card">
+            <h3>Marriage Services</h3>
+            <p>Complete wedding planning and decoration services for your special day</p>
+            <div class="sub-services" id="marriage-sub">
+                <div class="sub-service-item">☕ Coffee Service Available</div>
+                <div class="sub-service-item">🍦 Ice Cream Station</div>
+                <div class="sub-service-item">🌿 Sugarcane Juice Machine</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <h3>Contact info</h3>
+            <p>Email: shop@festival.com<br>Phone: +1 234 567 890<br>Address: 123 Festival St.</p>
+        </div>
+        <div class="footer-section">
+            <h3>About the Shop</h3>
+            <p>Your premier destination for festival essentials,<br>quality clothing, delicious snacks, and event services.<br>Serving customers since 2024.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: <span id="cart-total-price">₹0</span></h3>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
